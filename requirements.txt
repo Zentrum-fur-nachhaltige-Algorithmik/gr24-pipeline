@@ -1,0 +1,11 @@
+torch>=2.0
+numpy>=1.24
+matplotlib>=3.7
+pillow>=10.0
+pytest>=7.0
+modal>=0.66          # only for the Modal launchers (scripts/train_modal.py)
+
+# Optional, per feature (not needed for the synthetic quickstart or the tests):
+#   pip install scipy   # faster N3DV point init (KDTree); silently falls back without it
+#   pip install lpips   # perceptual loss (only if TrainerConfig.lambda_lpips > 0)
+#   pip install git+https://github.com/graphdeco-inria/diff-gaussian-rasterization.git  # CUDA fast rasterizer (GPU)
